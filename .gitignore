@@ -33,3 +33,22 @@ dist/
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+.env.*
+
+# ChromaDB / generated vector database
+backend/vectordb/
+
+# OS
+.DS_Store
+Thumbs.db
